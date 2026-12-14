@@ -285,12 +285,14 @@ end
 ## julia predicates we can mirror
 function Base.iseven(x::Basic)
     is_constant(x) || throw(ArgumentError("Non constant argument"))
-    iseven(N(x))
+    n = N(x)
+    n isa Integer && iseven(n)
 end
 
 function Base.isodd(x::Basic)
     is_constant(x) || throw(ArgumentError("Non constant argument"))
-    isodd(N(x))
+    n = N(x)
+    n isa Integer && isodd(n)
 end
 
 
