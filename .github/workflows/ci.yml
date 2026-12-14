@@ -31,10 +31,10 @@ jobs:
         include:
           # Apple Silicon; Julia 1.6 (min) has no native aarch64 macOS binaries
           - version: 'lts'
-            os: macOS-latest
+            os: macos-latest
             arch: aarch64
           - version: '1'
-            os: macOS-latest
+            os: macos-latest
             arch: aarch64
     steps:
       - uses: actions/checkout@v7
