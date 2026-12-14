@@ -24,7 +24,7 @@ jobs:
           # - 'nightly'
         os:
           - ubuntu-latest
-          - macOS-latest
+          - macos-26-intel
           - windows-latest
         arch:
           - x64
